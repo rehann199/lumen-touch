@@ -1,10 +1,10 @@
 # Technical Case Study: Lumen Touch
 
-An Android app that plays an animated effect on screen when the phone is unlocked. It is based on read-only inspection of the project. No source is reproduced; descriptions are deliberately high level.
+An Android app that plays an animated effect on screen when the phone is unlocked. No source is reproduced; descriptions are deliberately high level.
 
 ## 1. Context
 
-Lumen Touch adds a short animation to the moment a phone is unlocked. People choose an effect, adjust its colour and position and test it during setup.
+We created Lumen Touch, an Android app that plays a small animation from the fingerprint sensor, the face camera or a spot you choose each time you unlock your phone. People choose an effect, adjust its colour and position and test it during setup.
 
 ## 2. Requirements that shaped the design
 

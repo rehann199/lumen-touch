@@ -2,7 +2,7 @@
 
 ## What this repository is
 
-A portfolio showcase. It describes the engineering of Lumen Touch; it is not a source distribution.
+A portfolio showcase of Lumen Touch, which we created. It describes the engineering; it is not a source distribution.
 
 ## What is published
 
@@ -23,7 +23,7 @@ A portfolio showcase. It describes the engineering of Lumen Touch; it is not a s
 
 ## How the descriptions were produced
 
-The project was inspected read-only. Where behaviour could not be confirmed it is worded conservatively or left out. Diagram labels are conceptual and do not match production identifiers.
+Where behaviour could not be confirmed it is worded conservatively or left out. Diagram labels are conceptual and do not match production identifiers.
 
 ## Images
 

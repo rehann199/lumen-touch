@@ -2,7 +2,7 @@
 
 ## What it is
 
-Lumen Touch adds a short animation to the moment a phone is unlocked. People choose an effect, adjust its colour and position and test it during setup.
+We created Lumen Touch, an Android app that plays a small animation from the fingerprint sensor, the face camera or a spot you choose each time you unlock your phone. People choose an effect, adjust its colour and position and test it during setup.
 
 ## Features
 
@@ -23,7 +23,7 @@ Lumen Touch adds a short animation to the moment a phone is unlocked. People cho
 
 | Item | Detail |
 |---|---|
-| Project | Android personalisation app |
+| Project | Android personalisation app, created by us |
 | Platform | Android |
 | How it works | A React interface inside Capacitor, with a Java layer that draws the effect after an unlock |
 | Customisation | Effect, colour, position and tuning, including a two-screen option for foldables |

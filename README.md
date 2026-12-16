@@ -4,7 +4,7 @@
 
 # Lumen Touch: unlock effects for Android
 
-**An Android app that plays an animated effect on screen when the phone is unlocked.**
+**An Android app we created that plays an animated effect on screen when the phone is unlocked.**
 
 ### [Get it on Google Play](https://play.google.com/store/apps/details?id=com.lumentouch.app)
 
@@ -32,7 +32,7 @@ React · TypeScript · Capacitor · Java
 
 |  |  |
 |---|---|
-| **Project** | Android personalisation app |
+| **Project** | Android personalisation app, created by us |
 | **Platform** | Android |
 | **How it works** | A React interface inside Capacitor, with a Java layer that draws the effect after an unlock |
 | **Customisation** | Effect, colour, position and tuning, including a two-screen option for foldables |
